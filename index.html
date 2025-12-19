@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penguen Basket Oyunu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="score-board">
+            <h1>🐧 Penguen Basket 🏀</h1>
+            <div class="score">Skor: <span id="score">0</span></div>
+            <div class="attempts">Deneme: <span id="attempts">0</span></div>
+        </div>
+
+        <canvas id="gameCanvas"></canvas>
+
+        <div class="controls">
+            <p>Fare ile güç ve açı ayarlayın, tıklayarak atış yapın!</p>
+            <div class="power-bar">
+                <div class="power-label">Güç:</div>
+                <div class="power-fill" id="powerFill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video oynatıcı (gizli) -->
+    <div id="videoContainer" class="video-container hidden">
+        <video id="surpriseVideo" src="video.mp4"></video>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
